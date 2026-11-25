@@ -259,8 +259,6 @@ SET role = 'admin'
 WHERE email = 'seu-email@exemplo.com';
 ```
 
-Após a alteração, faça login novamente para obter um token com as permissões atualizadas.
-
 ---
 
 ## 🔒 Segurança
