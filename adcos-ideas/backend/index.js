@@ -9,6 +9,7 @@ const usuariosRouter = require("./routes/usuarios");
 const uploadRouter = require("./routes/upload");
 
 const app = express();
+app.set("trust proxy", 1);
 const port = process.env.PORT || 3001;
 
 if (!process.env.JWT_SECRET) {
