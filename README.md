@@ -165,6 +165,9 @@ Em seguida, execute o conteúdo do arquivo:
 database/schema.sql
 ```
 
+as fotos de perfil não persistem na demonstração
+```
+
 Esse arquivo cria as tabelas necessárias para o funcionamento da aplicação.
 
 ### 4. Configure o backend
